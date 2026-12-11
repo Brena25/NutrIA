@@ -1,0 +1,13 @@
+[
+  {
+    "id": "exemplo-001",
+    "nome": "Omelete de legumes",
+    "porcoes": 1,
+    "tempo_minutos": 15,
+    "ingredientes": [
+      {"alimento_id": "ovo", "quantidade_g": 100},
+      {"alimento_id": "cenoura", "quantidade_g": 50}
+    ],
+    "observacao": "Receita de referência. Os valores nutricionais devem ser calculados pela base nutricional."
+  }
+]

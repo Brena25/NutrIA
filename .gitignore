@@ -1,0 +1,40 @@
+# Variáveis de ambiente e credenciais locais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Segredos locais do Streamlit
+.streamlit/secrets.toml
+
+# Bytecode e caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Arquivos temporários, logs e scripts locais de teste
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+scratch_sim.py
+
+# Configurações locais de editores/IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
